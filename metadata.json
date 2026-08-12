@@ -1,0 +1,6 @@
+{
+  "name": "Intan Farissa H - Portfolio Otomotif",
+  "description": "Aplikasi portfolio otomotif modern dan presisi untuk Intan Farissa H.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
